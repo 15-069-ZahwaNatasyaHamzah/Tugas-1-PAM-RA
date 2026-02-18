@@ -1,3 +1,12 @@
+# Tugas 1 |  Pemrograman Aplikasi Mobile
+
+
+**Nama:** Zahwa Natasya Hamzah
+**NIM:** 123140069
+
+## SCREENSHOT APLIKASI
+![WhatsApp Image 2026-02-18 at 19 30 10](https://github.com/user-attachments/assets/99a1c6cf-d1f7-40a3-a30c-71f825dfb69f)
+
 This is a Kotlin Multiplatform project targeting Android, iOS, Desktop (JVM).
 
 * [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
